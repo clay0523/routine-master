@@ -1,0 +1,12 @@
+# Auto-generated data files — do not commit
+data/clients.csv
+data/routines.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
